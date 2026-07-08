@@ -1,0 +1,24 @@
+{
+  "name": "scentsasia",
+  "version": "3.0.0",
+  "private": true,
+  "description": "Scentsasia — editorial AI fragrance finder (Next.js + Tailwind + Gemini), inspired by YSL Scent-sation.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.21.0",
+    "framer-motion": "^11.3.19",
+    "next": "15.1.6",
+    "react": "19.0.0",
+    "react-dom": "19.0.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.0.0",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^4.0.0"
+  }
+}
